@@ -1,0 +1,30 @@
+{
+    "total_patients": 4,
+    "alerts": [
+        {
+            "id": 1,
+            "name": "Alice",
+            "age": 34,
+            "adverse_event": false
+        },
+        {
+            "id": 2,
+            "name": "Bob",
+            "age": 45,
+            "adverse_event": false
+        },
+        {
+            "id": 4,
+            "name": "Diana",
+            "age": 52,
+            "adverse_event": true
+        },
+        {
+            "id": 5,
+            "name": "Ethan",
+            "age": 40,
+            "adverse_event": false
+        }
+    ],
+    "status": "Submitted to Regulatory Authority"
+}
